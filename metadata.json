@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CRC-16 Modbus Calculator",
+  "description": "A high-performance CRC-16 (0xA001) calculator specifically designed for serial protocols like Modbus, featuring real-time calculation and bitwise visualization.",
+  "requestFramePermissions": []
+}
